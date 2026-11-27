@@ -159,7 +159,7 @@ export const ProjectPage: React.FC = () => {
             })}
           </div>
 
-          <div className="file-tree-quick-switch">
+          <div className="file-tree-quick-switch desktop-only-quick-switch">
             <span className="quick-switch-title">OTHER PROJECTS</span>
             {otherProjects.map((s) => {
               const other = projectsRegistry[s];
@@ -229,6 +229,18 @@ export const ProjectPage: React.FC = () => {
           </div>
         </section>
       </div>
+
+      <nav className="project-bottom-nav" aria-label="Other Projects">
+        <span className="bottom-nav-title">OTHER PROJECTS</span>
+        <div className="bottom-nav-links">
+          {otherProjects.map((s) => (
+            <Link key={s} to={`/projects/${s}?file=README.md`} className="bottom-nav-link">
+              <span>{projectsRegistry[s].title}</span>
+              <span>→</span>
+            </Link>
+          ))}
+        </div>
+      </nav>
     </div>
   );
 };

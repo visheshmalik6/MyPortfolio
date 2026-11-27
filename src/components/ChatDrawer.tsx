@@ -198,7 +198,7 @@ export const ChatDrawer: React.FC = () => {
         aria-label="Ask AI about Vishesh"
       >
         <span className="chatbot-trigger-dot"></span>
-        <span>Ask AI about Vishesh</span>
+        <span className="chatbot-trigger-text">Ask AI about Vishesh</span>
       </button>
 
       {chatOpen && (

@@ -290,7 +290,7 @@ export const IdeLayout: React.FC = () => {
             aria-label="Open Command Palette"
           >
             <span className="cmd-trigger-icon">⌘</span>
-            <span>Command Palette</span>
+            <span className="cmd-trigger-text">Command Palette</span>
             <span className="cmd-trigger-shortcut">Ctrl+K</span>
           </button>
         </div>
@@ -404,22 +404,22 @@ export const IdeLayout: React.FC = () => {
             <span className="status-dot-green"></span>
             <span className="branch-name">main*</span>
           </span>
-          <span className="status-item">
+          <span className="status-item status-hide-mobile">
             <span className="status-diag-icon">✓</span>
             <span>0 errors, 0 warnings</span>
           </span>
           {isProject && (
-            <span className="status-item status-file-pill">
+            <span className="status-item status-file-pill status-hide-mobile">
               <span>{activeProjectFile}</span>
             </span>
           )}
         </div>
 
         <div className="status-bar-right">
-          <span className="status-item status-mono">{cursorPosition}</span>
-          <span className="status-item status-mono">UTF-8</span>
+          <span className="status-item status-mono status-hide-mobile">{cursorPosition}</span>
+          <span className="status-item status-mono status-hide-mobile">UTF-8</span>
           <span className="status-item status-mono">
-            {isProject ? activeFileLanguage : 'React + TypeScript'}
+            {isProject ? activeFileLanguage : 'React + TS'}
           </span>
         </div>
       </footer>
